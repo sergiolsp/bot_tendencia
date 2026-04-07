@@ -1,0 +1,11 @@
+# Copie para terraform.tfvars e preencha com seus valores
+# NÃO commite terraform.tfvars se contiver dados sensíveis
+
+aws_region           = "ap-southeast-1"
+instance_id          = "i-0abc1234def56789"    # ou deixe em branco e use instance_tag_name
+instance_tag_name    = "bot-server"
+ssh_user             = "ubuntu"
+ssh_private_key_path = "~/.ssh/minha_chave.pem"
+app_dir              = "/opt/bot_tendencia"
+env_file_local_path  = ".env"
+service_name         = "bot-tendencia"

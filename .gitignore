@@ -1,0 +1,48 @@
+# ── Python ──────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ── Virtual env ──────────────────────────────────────────────
+venv/
+.venv/
+env/
+
+# ── Segredos / configuração sensível ─────────────────────────
+.env
+*.pem
+*.key
+terraform.tfvars
+*.tfstate
+*.tfstate.backup
+.terraform/
+.terraform.lock.hcl
+
+# ── Dados e logs ─────────────────────────────────────────────
+logs/
+data/
+*.db
+*.sqlite
+*.jsonl
+
+# ── Kill switch ───────────────────────────────────────────────
+KILL_SWITCH
+
+# ── OS ───────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
